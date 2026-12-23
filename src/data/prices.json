@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T10:07:18.843Z",
+  "fetched_at": "2026-12-23T06:08:50.008Z",
   "unit": "usd_per_million_tokens",
   "source": "openrouter",
   "notes": "Catalog rates from OpenRouter (public model list). Not a notarized vendor price sheet.",
@@ -37,10 +37,10 @@
       "source_label": "OpenRouter catalog"
     },
     "gpt-5.6-sol": {
-      "input": 5,
-      "output": 30,
-      "cache_read": 0.5,
-      "cache_write": 6.25,
+      "input": 5.5,
+      "output": 33,
+      "cache_read": 0.55,
+      "cache_write": 6.875,
       "source": "openrouter",
       "source_label": "OpenRouter catalog"
     },
